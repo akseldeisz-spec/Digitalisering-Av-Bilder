@@ -4,10 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Side 2</title>
+    <title>Hovedside</title>
+    <link rel="stylesheet" href="generell.css">
 </head>
 
 <body>
+  <main>
+
+    <h1>Digitalisering av bilder</h1>
+
+    <h2>Hva er digitalisering av bilder?</h2>
+    <p>
+        Digitalisering av bilder handler om å representere et bilde
+        ved hjelp av tall som en datamaskin kan forstå. Bildet deles
+        inn i mange små firkanter som kalles piksler. Hver piksel får
+        en tallverdi som beskriver fargen. Datamaskinen lagrer disse
+        verdiene ved hjelp av nuller og enere.
+    </p>
+
+    <h2>Piksler og oppløsning</h2>
+    <p>
+        En piksel er det minste bildeelementet i et digitalt rasterbilde.
+        Oppløsning beskriver hvor mange piksler et bilde består av.
+        Et bilde med en oppløsning på 1920 x 1080 inneholder over
+        to millioner piksler.
+    </p>
+    <p>
+        Jo høyere oppløsning et bilde har, desto flere detaljer kan
+        det inneholde. Samtidig krever bildet vanligvis mer lagringsplass.
+    </p>
+
+    <h2>RGB og farger</h2>
+    <p>
+        RGB står for rød, grønn og blå. Ved å kombinere forskjellige
+        mengder av disse tre fargene kan datamaskinen representere
+        millioner av forskjellige farger. Hver fargekanal har
+        vanligvis en verdi mellom 0 og 255.
+    </p>
+
+    <h3>Eksempler på RGB-verdier</h3>
+
+    <p>RGB(255, 0, 0) - Rød</p>
+    <p>RGB(0, 255, 0) - Grønn</p>
+    <p>RGB(0, 0, 255) - Blå</p>
+    <p>RGB(255, 255, 255) - Hvit</p>
+    <p>RGB(0, 0, 0) - Svart</p>
+
+    <h2>Fargedybde</h2>
+    <p>
+        Fargedybde beskriver hvor mange bits som brukes til å
+        representere fargen til en piksel. Jo høyere fargedybde,
+        desto flere forskjellige farger kan bildet inneholde.
+        Et vanlig RGB-bilde bruker 24 bits per piksel, fordelt
+        på 8 bits for hver av de tre fargekanalene.
+    </p>
+
+    <p>1 bit = 2 farger</p>
+    <p>4 bit = 16 farger</p>
+    <p>8 bit = 256 farger</p>
+    <p>16 bit = 65 536 farger</p>
+    <p>24 bit = 16 777 216 farger</p>
+
+    <h2>Binærkode</h2>
+    <p>
+        Datamaskiner lagrer informasjon ved hjelp av det binære
+        tallsystemet. Dette tallsystemet består kun av nuller og
+        enere. Fargene i et digitalt bilde blir derfor representert
+        som binære tall.
+    </p>
+    <p>
+        For eksempel kan en rød piksel med RGB-verdien (255, 0, 0)
+        representeres slik:
+    </p>
+
+    <p>11111111 00000000 00000000</p>
+
+    <h2>Filstørrelse</h2>
+    <p>
+        Filstørrelsen til et bilde avhenger blant annet av
+        oppløsningen og fargedybden. Flere piksler og høyere
+        fargedybde krever mer lagringsplass før komprimering.
+    </p>
+
+    <h3>Formel for ukomprimerte pikseldata</h3>
+
+    <p>Bredde x høyde x fargedybde / 8 = antall bytes</p>
+
+    <p>
+        Et bilde på 1920 x 1080 piksler med en fargedybde
+        på 24 bit krever omtrent 6,22 MB til pikseldataene
+        før komprimering.
+    </p>
+
+    <h2>Komprimering av bilder</h2>
+    <p>
+        Komprimering brukes for å redusere filstørrelsen til
+        et bilde. Dette gjør det enklere å lagre og dele bilder,
+        samtidig som nettsider kan lastes inn raskere.
+    </p>
+
+    <h3>Komprimering med tap</h3>
+    <p>
+        Ved komprimering med tap fjernes noe av bildeinformasjonen
+        for å redusere filstørrelsen. Dette kan føre til dårligere
+        bildekvalitet. JPEG er et eksempel på et slikt bildeformat.
+    </p>
+
+    <h3>Komprimering uten tap</h3>
+    <p>
+        Ved komprimering uten tap reduseres filstørrelsen uten
+        at bildeinformasjon går tapt. PNG er et eksempel på
+        et slikt bildeformat.
+    </p>
+
+    <h2>Rastergrafikk og vektorgrafikk</h2>
+
+    <h3>Rastergrafikk</h3>
+    <p>
+        Rastergrafikk består av piksler. Når et rasterbilde
+        forstørres, kan bildet bli uskarpt og pikslene kan bli
+        synlige. JPEG og PNG er eksempler på rastergrafikk.
+    </p>
+
+    <h3>Vektorgrafikk</h3>
+    <p>
+        Vektorgrafikk består av matematiske beskrivelser av
+        linjer, kurver og geometriske former. Dette gjør at
+        bildet kan forstørres uten å miste skarpheten.
+        SVG er et eksempel på vektorgrafikk.
+    </p>
+
+    <h2>Hvorfor er digitalisering av bilder viktig?</h2>
+    <p>
+        Digitalisering gjør det mulig å lagre, redigere, kopiere
+        og dele bilder elektronisk. Teknologien brukes blant annet
+        innen sosiale medier, fotografering, nettsider, dataspill,
+        kunstig intelligens og grafisk design.
+    </p>
+
+    <h2>Om prosjektet vårt</h2>
+    <p>
+        Med dette prosjektet ønsker vi å demonstrere hvordan
+        datamaskiner tolker, behandler og lagrer digitale bilder.
+        Ved hjelp av HTML, CSS og JavaScript ønsker vi å gjøre
+        teorien interaktiv.
+    </p>
+    <p>
+        Målet er at brukeren selv skal kunne utforske sammenhengen
+        mellom piksler, oppløsning, farger, binærkode og lagringsplass.
+        På denne måten ønsker vi å gjøre digitalisering av bilder
+        enklere å forstå gjennom praktiske eksempler.
+    </p>
+
+</main>
+
 
 </body>
 
