@@ -4,4 +4,26 @@
     --Lilla: #7C3AED;
     --Blå: #2563EB;
     --MørkeBlå: #111827;
+
+
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+body{
+    min-width: 100vh;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
 }
